@@ -2,6 +2,7 @@
 session_start();
 
 if (!isset($_POST['submitted'])) {
+    //reset error messages and inputs
     $_SESSION['errors'] = [
         'nameError' => '',
         'emailError' => '',

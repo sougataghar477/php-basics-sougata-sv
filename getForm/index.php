@@ -1,6 +1,6 @@
 <?php
 session_start();
-
+    //reset error messages and inputs
 if (!isset($_GET['submitted'])) {
     $_SESSION['errors'] = [
         'nameError' => '',
